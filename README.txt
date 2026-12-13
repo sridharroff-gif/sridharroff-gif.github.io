@@ -1,16 +1,17 @@
-Sridhar R — Portfolio Website
+Sridhar R. — Personal Portfolio
 
-Files:
-- index.html: portfolio content
-- style.css: responsive emerald-green and black design
-- script.js: mobile navigation and footer year
-- assets/sridhar-profile.webp: profile portrait
-- certificates/: three HP LIFE certificate PDFs
+A responsive portfolio with an emerald-and-black visual system, interactive 3D-style portrait stage, scroll reveals, skills, projects, education, event participation and certificate links.
 
-Publish with GitHub Pages:
-1. Upload the complete contents of this folder to the root of your repository.
-2. In Settings > Pages, choose Deploy from a branch, main, and /(root).
-3. Save and wait for deployment.
+PUBLISHING ON GITHUB PAGES
+1. Extract this ZIP.
+2. Upload the CONTENTS of Sridhar_Portfolio into the root of your repository (not the enclosing folder).
+3. Commit the changes to the main branch.
+4. Keep GitHub Pages set to Deploy from a branch → main → /(root).
+
+Files and folders that must remain together:
+- index.html, style.css, script.js
+- assets/sridhar-profile.webp
+- certificates/*.pdf
 
 Contact: sridhar.r.off@gmail.com
 GitHub: https://github.com/sridharroff-gif
