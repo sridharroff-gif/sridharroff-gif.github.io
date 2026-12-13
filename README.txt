@@ -1,18 +1,17 @@
-# Sridhar R — Portfolio Website
+Sridhar R — Portfolio Website
 
-A responsive, dark-themed portfolio starter built with HTML, CSS and JavaScript.
+Files:
+- index.html: portfolio content
+- style.css: responsive emerald-green and black design
+- script.js: mobile navigation and footer year
+- assets/sridhar-profile.webp: profile portrait
+- certificates/: three HP LIFE certificate PDFs
 
-## Preview locally
-1. Extract the ZIP file.
-2. Open the `index.html` file in a web browser.
+Publish with GitHub Pages:
+1. Upload the complete contents of this folder to the root of your repository.
+2. In Settings > Pages, choose Deploy from a branch, main, and /(root).
+3. Save and wait for deployment.
 
-You can also open the folder in Visual Studio Code and use the Live Server extension.
-
-## Personalize before publishing
-Search in `index.html` and replace:
-- Your email is already set to `sridhar.r.off@gmail.com`. Your GitHub profile and AI Studio app link are also added.
-- The LinkedIn and GitHub homepage links with your profile URLs.
-- The two prototype project descriptions with accurate project names, details and demo/repository links.
-- Add a profile photo, project screenshots, certificates, and any additional achievements if you want.
-
-The current page uses the details shared so far: B.Sc. Computer Science with AI at Agurchand Manmull Jain College (2025–2028), Good Shepherd Matriculation Higher Secondary School (completed 2025), Python, Java, Power BI, data analytics, AI-assisted prototyping, and participation in AI Geeks' 2nd anniversary event (2026).
+Contact: sridhar.r.off@gmail.com
+GitHub: https://github.com/sridharroff-gif
+AI Studio project: https://ai.studio/apps/8d33a781-1898-4a52-a888-68fb06b8e555
