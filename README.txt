@@ -1,17 +1,26 @@
-Sridhar R. — Personal Portfolio
+Sridhar R — Portfolio Website
 
-A responsive portfolio with an emerald-and-black visual system, interactive 3D-style portrait stage, scroll reveals, skills, projects, education, event participation and certificate links.
+Updated edition:
+- Emerald-green and black responsive portfolio.
+- Interactive 3D-inspired hero scene with a floating cube, orbit rings, and pointer tilt.
+- Certificate gallery now includes five credentials:
+  * AI for Beginners (HP LIFE)
+  * AI for Business Professionals (HP LIFE)
+  * Introduction to Cybersecurity Awareness (HP LIFE)
+  * Nextgen Code & Chill — Learn, Launch, Lead (16 May 2025)
+  * Umagine TN (8–9 January 2026; Certificate No. UTN07627)
 
-PUBLISHING ON GITHUB PAGES
-1. Extract this ZIP.
-2. Upload the CONTENTS of Sridhar_Portfolio into the root of your repository (not the enclosing folder).
-3. Commit the changes to the main branch.
-4. Keep GitHub Pages set to Deploy from a branch → main → /(root).
+Files:
+- index.html: portfolio content
+- style.css: responsive styling and 3D-inspired effects
+- script.js: mobile navigation, footer year, and pointer-driven 3D tilt
+- assets/: profile portrait
+- certificates/: certificate PDFs and image
 
-Files and folders that must remain together:
-- index.html, style.css, script.js
-- assets/sridhar-profile.webp
-- certificates/*.pdf
+Publish:
+1. Extract the ZIP.
+2. Upload the contents of the Sridhar_Portfolio folder to your GitHub repository (replace the older files).
+3. Commit/push the changes. If connected to Vercel, it should redeploy automatically.
 
 Contact: sridhar.r.off@gmail.com
 GitHub: https://github.com/sridharroff-gif
