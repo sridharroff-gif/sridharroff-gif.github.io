@@ -1,27 +1,19 @@
-Sridhar R — Portfolio Website
+SRIDHAR R. — FUTURISTIC AI DEVELOPER PORTFOLIO
 
-Updated edition:
-- Emerald-green and black responsive portfolio.
-- Interactive 3D-inspired hero scene with a floating cube, orbit rings, and pointer tilt.
-- Certificate gallery now includes five credentials:
-  * AI for Beginners (HP LIFE)
-  * AI for Business Professionals (HP LIFE)
-  * Introduction to Cybersecurity Awareness (HP LIFE)
-  * Nextgen Code & Chill — Learn, Launch, Lead (16 May 2025)
-  * Umagine TN (8–9 January 2026; Certificate No. UTN07627)
+This is a static website for GitHub Pages.
 
-Files:
-- index.html: portfolio content
-- style.css: responsive styling and 3D-inspired effects
-- script.js: mobile navigation, footer year, and pointer-driven 3D tilt
-- assets/: profile portrait
-- certificates/: certificate PDFs and image
+FILES
+- index.html: website structure and content
+- style.css: emerald/black professional visual design and responsive layout
+- script.js: mobile navigation, year, and subtle pointer interaction
+- assets/: profile image
+- certificates/: five certificate files
 
-Publish:
-1. Extract the ZIP.
-2. Upload the contents of the Sridhar_Portfolio folder to your GitHub repository (replace the older files).
-3. Commit/push the changes. If connected to Vercel, it should redeploy automatically.
+PUBLISH TO YOUR EXISTING GITHUB PAGES REPOSITORY
+1. Extract this ZIP.
+2. Open the inner Sridhar_AI_Portfolio folder.
+3. Upload the CONTENTS of this folder (not the outer folder and not the ZIP) to the root of your existing repository.
+4. Replace the existing index.html, style.css, and script.js when prompted. Keep the assets and certificates folders.
+5. Commit to main. GitHub Pages should deploy automatically.
 
-Contact: sridhar.r.off@gmail.com
-GitHub: https://github.com/sridharroff-gif
-AI Studio project: https://ai.studio/apps/8d33a781-1898-4a52-a888-68fb06b8e555
+The visual direction is professional futuristic AI, not gaming. It retains the emerald green and black palette.
